@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#0a0a14"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0453a"/>
+      <stop offset="100%" stop-color="#9b1c1c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="url(#bg)" stroke="url(#ring)" stroke-width="3"/>
+  <g transform="translate(0 12)">
+  <rect x="68" y="86" width="120" height="72" rx="5" fill="#0a0a14" stroke="url(#ring)" stroke-width="4"/>
+  <rect x="68" y="72" width="120" height="14" fill="#f4ead8"/>
+  <path d="M80,72 H96 L88,86 H72 Z M112,72 H128 L120,86 H104 Z M144,72 H160 L152,86 H136 Z M176,72 H188 V78 L183,86 H168 Z" fill="#9b1c1c"/>
+  <g transform="rotate(-11 68 70)">
+    <rect x="68" y="56" width="120" height="14" fill="#f4ead8"/>
+    <path d="M80,56 H96 L88,70 H72 Z M112,56 H128 L120,70 H104 Z M144,56 H160 L152,70 H136 Z M176,56 H188 V62 L183,70 H168 Z" fill="#9b1c1c"/>
+  </g>
+  <polygon points="128.0,100.0 133.9,115.9 150.8,116.6 137.5,127.1 142.1,143.4 128.0,134.0 113.9,143.4 118.5,127.1 105.2,116.6 122.1,115.9" fill="url(#ring)"/>
+  </g>
+  <text x="128" y="210" font-family="monospace" font-size="24" font-weight="bold" fill="url(#ring)" text-anchor="middle" letter-spacing="3">imdb</text>
+  <text x="128" y="228" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">movie and series browser</text>
+</svg>

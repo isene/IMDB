@@ -2,7 +2,7 @@
 
 ![Ruby](https://img.shields.io/badge/language-Ruby-red) [![Gem Version](https://badge.fury.io/rb/imdb-terminal.svg)](https://badge.fury.io/rb/imdb-terminal) ![Unlicense](https://img.shields.io/badge/license-Unlicense-green) ![Stay Amazing](https://img.shields.io/badge/Stay-Amazing-important)
 
-<img src="img/logo.png" align="left" width="150" height="150"> A powerful Ruby-based terminal application for discovering and managing movies and TV series from IMDb's Top 250 lists and trending lists.
+<img src="img/imdb_logo.svg" align="left" width="150" height="150"> A powerful Ruby-based terminal application for discovering and managing movies and TV series from IMDb's Top 250 lists and trending lists.
 
 > *"Cut down the time spent on searching in favor of time spent watching and cuddling"*
 
